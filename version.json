@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.2.0",
-  "apk": "health-steward-0.2.0.apk",
-  "sha256": "36c081c506a3129f5895899777da4da8bc8e231d9ba089c1882df647be239d77",
-  "size": 48153796,
-  "notes": "Telegram 的功能搬进 App：天气和下雨提醒、手机电量、手机作息对照、天气城市、连接电池管家；登录只留扫一扫；代码精简三成"
+  "versionCode": 6,
+  "versionName": "0.3.0",
+  "apk": "health-steward-0.3.0.apk",
+  "sha256": "da54a0d4397fdfbc1889aa42fd3603cdec17ff8257cdac24a2be7b6114d02740",
+  "size": 48219336,
+  "notes": "七个新指标：身体电量、睡眠规律、最大摄氧量和体能年龄、体能疲劳状态、运动后心率恢复、两级生病预警；早报、周一复盘、异常提醒由 AI 写"
 }
