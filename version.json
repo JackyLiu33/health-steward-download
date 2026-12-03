@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.2",
-  "apk": "health-steward-0.3.2.apk",
-  "sha256": "4888dacac23c83404e274faff98027a44c82eef185cdbfd3947b62ad4d07e9bc",
+  "versionCode": 9,
+  "versionName": "0.3.3",
+  "apk": "health-steward-0.3.3.apk",
+  "sha256": "9e93878cec5bd806f120f608e95bc3c110a16dd4bafd89a4fceba5fd63f64d15",
   "size": 48235476,
-  "notes": "闹钟检查改成按五档比计划起床时间：没定、别的闹钟、太早、正好、太晚，作息计划卡和睡前提醒用同一套规则"
+  "notes": "删掉今天页的手机电量卡（常和手机右上角对不上）；闹钟检查按五档比计划起床时间（0.3.2）"
 }
