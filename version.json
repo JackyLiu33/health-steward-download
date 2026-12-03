@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apk": "health-steward-0.1.1.apk",
-  "sha256": "82dcda2ed458772ee08e91ccf31cf06ab21cfa8134dee00d013066d95483635d",
-  "size": 48137276,
-  "notes": "修小米登录；作息计划接上 Telegram 的进度"
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apk": "health-steward-0.1.2.apk",
+  "sha256": "9c0d247f91442a28a95c59b0a0c77beacf448fabea85c7577fc4d67fe86af016",
+  "size": 48170184,
+  "notes": "修小米登录（前台服务等确认、扫一扫备用）；检查更新显示进度和失败原因"
 }
