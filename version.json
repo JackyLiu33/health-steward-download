@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.1",
-  "apk": "health-steward-0.3.1.apk",
-  "sha256": "13e8333520b217ee82708ad0aff4e73d87e761628c8a31f5d65732ae48190179",
-  "size": 48235480,
-  "notes": "体能年龄改用 FRIEND 同龄中位数对照、按最近 30 天算；设置里可填身高体重，训练页加增肌蛋白质参考"
+  "versionCode": 8,
+  "versionName": "0.3.2",
+  "apk": "health-steward-0.3.2.apk",
+  "sha256": "4888dacac23c83404e274faff98027a44c82eef185cdbfd3947b62ad4d07e9bc",
+  "size": 48235476,
+  "notes": "闹钟检查改成按五档比计划起床时间：没定、别的闹钟、太早、正好、太晚，作息计划卡和睡前提醒用同一套规则"
 }
