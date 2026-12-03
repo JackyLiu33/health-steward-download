@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.3",
-  "apk": "health-steward-0.1.3.apk",
-  "sha256": "ffa845843e6b34f86cfe1f77fe10afb2432cb13194467cebe9f4e7e50b0ffcc8",
-  "size": 48186564,
-  "notes": "登录改回小米自己的跳转；登录按钮显示倒计时；后台省电（睡觉不同步、没新数据时拉长间隔）并记录耗电"
+  "versionCode": 5,
+  "versionName": "0.2.0",
+  "apk": "health-steward-0.2.0.apk",
+  "sha256": "36c081c506a3129f5895899777da4da8bc8e231d9ba089c1882df647be239d77",
+  "size": 48153796,
+  "notes": "Telegram 的功能搬进 App：天气和下雨提醒、手机电量、手机作息对照、天气城市、连接电池管家；登录只留扫一扫；代码精简三成"
 }
