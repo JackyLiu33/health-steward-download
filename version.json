@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.3.4",
-  "apk": "health-steward-0.3.4.apk",
-  "sha256": "69b729e08cca904195ce31bde448d04ebbc9f1fe25e9e9f208ded0f22c5db19f",
-  "size": 48235480,
-  "notes": "下拉刷新快了很多（同步不再每个请求前等 1 秒多）；首页指标格子点开后有解释：是什么、高好还是低好、今天怎么样"
+  "versionCode": 11,
+  "versionName": "0.3.5",
+  "apk": "health-steward-0.3.5.apk",
+  "sha256": "19a4955f7799f4e77930149849bce9906cd8c09ecaebc1adf55264172a87cc04",
+  "size": 48251864,
+  "notes": "首页不再自相矛盾；三个圆环下加 AI 写的「今日解读」，早报也用它；助理打开思考；今天页睡过一觉才换天，不在零点换"
 }
