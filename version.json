@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.3.3",
-  "apk": "health-steward-0.3.3.apk",
-  "sha256": "9e93878cec5bd806f120f608e95bc3c110a16dd4bafd89a4fceba5fd63f64d15",
-  "size": 48235476,
-  "notes": "删掉今天页的手机电量卡（常和手机右上角对不上）；闹钟检查按五档比计划起床时间（0.3.2）"
+  "versionCode": 10,
+  "versionName": "0.3.4",
+  "apk": "health-steward-0.3.4.apk",
+  "sha256": "69b729e08cca904195ce31bde448d04ebbc9f1fe25e9e9f208ded0f22c5db19f",
+  "size": 48235480,
+  "notes": "下拉刷新快了很多（同步不再每个请求前等 1 秒多）；首页指标格子点开后有解释：是什么、高好还是低好、今天怎么样"
 }
