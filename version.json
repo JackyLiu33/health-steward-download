@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.3.6",
-  "apk": "health-steward-0.3.6.apk",
-  "sha256": "08f281d6b7fa99ed22e920995a11e192ef0d36fe2b7944676e706e8d633dd309",
-  "size": 48251864,
-  "notes": "天气的「今天」「明天」照日历日零点换，零点前取到的天气零点后不再显示"
+  "versionCode": 13,
+  "versionName": "0.3.7",
+  "apk": "health-steward-0.3.7.apk",
+  "sha256": "b21b814ee820c3004eedd72ddc210012620c003c43517323f68f8e49190f0c1a",
+  "size": 48235476,
+  "notes": "去掉今日解读，早报按规则写；早报和恢复、病兆提醒等昨晚睡眠到齐（睡着满 3 小时）再发"
 }
