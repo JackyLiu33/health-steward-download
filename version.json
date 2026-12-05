@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.3.7",
-  "apk": "health-steward-0.3.7.apk",
-  "sha256": "b21b814ee820c3004eedd72ddc210012620c003c43517323f68f8e49190f0c1a",
-  "size": 48235476,
-  "notes": "去掉今日解读，早报按规则写；早报和恢复、病兆提醒等昨晚睡眠到齐（睡着满 3 小时）再发"
+  "versionCode": 14,
+  "versionName": "0.3.8",
+  "apk": "health-steward-0.3.8.apk",
+  "sha256": "cc7daea7b656f6847a2972a8a7e03b63bf8ab8a2c140c8bfa7810779af352679",
+  "size": 48251860,
+  "notes": "下拉刷新不再转圈，刷新状态看左上角；下拉到位开始刷新时轻震一下"
 }
