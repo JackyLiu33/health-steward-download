@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.3.9",
-  "apk": "health-steward-0.3.9.apk",
-  "sha256": "bce7dae5335c8984756714489c406b3effa728758e87970b24754850eb8ad8d0",
-  "size": 48268244,
-  "notes": "后台同步提速：小米请求并发、今天的明细只读新的；设置页显示平均每次几秒和最慢的一步"
+  "versionCode": 16,
+  "versionName": "0.3.10",
+  "apk": "health-steward-0.3.10.apk",
+  "sha256": "327f52ef6440c96700bdd12651f1407ca1470a64225e545e081ea6d90ec95cbc",
+  "size": 48268248,
+  "notes": "有新版本时主动通知：每天最多查一次，点通知直接下载；设置「通知」里可以关"
 }
