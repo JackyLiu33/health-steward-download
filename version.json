@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.3.10",
-  "apk": "health-steward-0.3.10.apk",
-  "sha256": "327f52ef6440c96700bdd12651f1407ca1470a64225e545e081ea6d90ec95cbc",
-  "size": 48268248,
-  "notes": "有新版本时主动通知：每天最多查一次，点通知直接下载；设置「通知」里可以关"
+  "versionCode": 17,
+  "versionName": "0.4.0",
+  "apk": "health-steward-0.4.0.apk",
+  "sha256": "4173eec0035f5ab0dab28c597570cf3a64683f8024b7de81710bb5c70aafe2db",
+  "size": 48317400,
+  "notes": "AI 会自己查数据：要看什么自己调工具在手机上算，回答下面能展开看它查了哪些数据；设置里显示本月问了几次、大约花了多少钱"
 }
