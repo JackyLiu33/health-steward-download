@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.4.0",
-  "apk": "health-steward-0.4.0.apk",
-  "sha256": "4173eec0035f5ab0dab28c597570cf3a64683f8024b7de81710bb5c70aafe2db",
-  "size": 48317400,
-  "notes": "AI 会自己查数据：要看什么自己调工具在手机上算，回答下面能展开看它查了哪些数据；设置里显示本月问了几次、大约花了多少钱"
+  "versionCode": 18,
+  "versionName": "0.4.1",
+  "apk": "health-steward-0.4.1.apk",
+  "sha256": "55690a8e495abafd7255166fedc2b683584900fdf239a12e6845b18d4d9fdf7f",
+  "size": 48333784,
+  "notes": "病兆预警换成斯坦福 NightSignal：每晚取睡眠时没走动的心率，连续两晚比自己的基线高 3 是黄色、高 4 是红色；趋势页「身体信号记录」里有新旧算法过去 90 天各会提醒几次"
 }
