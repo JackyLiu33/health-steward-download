@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.4.1",
-  "apk": "health-steward-0.4.1.apk",
-  "sha256": "55690a8e495abafd7255166fedc2b683584900fdf239a12e6845b18d4d9fdf7f",
-  "size": 48333784,
-  "notes": "病兆预警换成斯坦福 NightSignal：每晚取睡眠时没走动的心率，连续两晚比自己的基线高 3 是黄色、高 4 是红色；趋势页「身体信号记录」里有新旧算法过去 90 天各会提醒几次"
+  "versionCode": 19,
+  "versionName": "0.4.2",
+  "apk": "health-steward-0.4.2.apk",
+  "sha256": "e95278ba951e6dcb9ed62e157df08045fb9ec13e44ec801cd69790becef599ca",
+  "size": 48366552,
+  "notes": "恢复分、睡眠分有了新算法，对照两周：今天页圆环下面的小字「新算法：X」，设置页「算法对照」能看过去 90 天两套差多少；两周后你选一套"
 }
