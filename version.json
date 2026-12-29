@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.4.2",
-  "apk": "health-steward-0.4.2.apk",
-  "sha256": "e95278ba951e6dcb9ed62e157df08045fb9ec13e44ec801cd69790becef599ca",
-  "size": 48366552,
-  "notes": "恢复分、睡眠分有了新算法，对照两周：今天页圆环下面的小字「新算法：X」，设置页「算法对照」能看过去 90 天两套差多少；两周后你选一套"
+  "versionCode": 20,
+  "versionName": "0.4.3",
+  "apk": "health-steward-0.4.3.apk",
+  "sha256": "7599fbbf21eb4978fa3aa432686c69d6578e8c1e7148bea1754e516c5e311f01",
+  "size": 48350168,
+  "notes": "恢复分、睡眠分正式换成新算法，原来的删掉；升级后第一次同步会把以前的日子一起重算；点开睡眠圆环能看四项各得几分"
 }
