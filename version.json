@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "0.6.0",
-  "apk": "health-steward-0.6.0.apk",
-  "sha256": "027fdada6b0a0602c8987b8daaf2f0e0675a46fd076fbbde5120c42a06382ba2",
-  "size": 48432104,
-  "notes": "练后感觉分五档，多了「正常」；第二天早上再问一句缓过来没有，和恢复分一起决定今天怎么练。"
+  "versionCode": 26,
+  "versionName": "0.6.1",
+  "apk": "health-steward-0.6.1.apk",
+  "sha256": "3d07f8c3c740b1d5f87a391619cbcbaab5b4e574a909e03ff75664bd1567f793",
+  "size": 48432100,
+  "notes": "断过档以后，只和断档以后的心率变异性比，不再连着几周说「略低」；恢复分是红的时，肌肉缓过来了也只建议练轻一点；恢复分只当参考的那几天，身体电量按睡眠算。"
 }
