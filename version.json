@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "0.5.2",
-  "apk": "health-steward-0.5.2.apk",
-  "sha256": "5b8c50c409502b43c0e82c063c2456778396a13f712d84633a6d94f26d01c8be",
-  "size": 48399336,
-  "notes": "作息计划和睡眠需要量会跟着你最近的作息走；恢复分下面写明原因，首页只留一个结论；没戴手环的日子不再当成休息。"
+  "versionCode": 24,
+  "versionName": "0.5.3",
+  "apk": "health-steward-0.5.3.apk",
+  "sha256": "94db09c1e547c791fee9a43f44a05a6c8ec123b1cabb289a1c211e77a312a1ba",
+  "size": 48399332,
+  "notes": "手环断过几天以后会重新认识你的平时水平；记录太少时恢复分显示成灰色，只当参考。"
 }
