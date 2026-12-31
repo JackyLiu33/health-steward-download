@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.5.3",
-  "apk": "health-steward-0.5.3.apk",
-  "sha256": "94db09c1e547c791fee9a43f44a05a6c8ec123b1cabb289a1c211e77a312a1ba",
-  "size": 48399332,
-  "notes": "手环断过几天以后会重新认识你的平时水平；记录太少时恢复分显示成灰色，只当参考。"
+  "versionCode": 25,
+  "versionName": "0.6.0",
+  "apk": "health-steward-0.6.0.apk",
+  "sha256": "027fdada6b0a0602c8987b8daaf2f0e0675a46fd076fbbde5120c42a06382ba2",
+  "size": 48432104,
+  "notes": "练后感觉分五档，多了「正常」；第二天早上再问一句缓过来没有，和恢复分一起决定今天怎么练。"
 }
